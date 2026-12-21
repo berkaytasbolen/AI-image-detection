@@ -1,0 +1,16 @@
+# Web arayüzü ve train_head.py için. Önce PyTorch (CUDA) kurulur:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+torch
+torchvision
+timm
+scikit-learn
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+# testler
+httpx
+pytest
+pyarrow
+huggingface_hub
+safetensors
